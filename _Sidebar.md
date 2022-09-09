@@ -9,7 +9,7 @@
 - [Ground Rule]
 - [Naming Convention]
 - [Commit Rule](https://github.com/skLee-HGU/LearnTube3/wiki/Commit-Rule)
-- [Branch Rule]
+- [Branch Rule](https://github.com/skLee-HGU/LearnTube3/wiki/Branch-Rule)
 
 ### 🤔 스프린트 회의
 
