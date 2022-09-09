@@ -1,5 +1,5 @@
 ### 📖 개발문서
-- [기술스택]
+- [기술스택](https://github.com/skLee-HGU/LearnTube3/wiki/%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D)
 - [기능]
 - [기획서](https://docs.google.com/presentation/d/1fea_UdrUj1VS_OpbH-qhN6NL6p9VZ0nJEHgEKKA0ACY/edit)
 - [API 명세](https://www.notion.so/API-52a7f35d065f44b29c5b845c1f015b50)
